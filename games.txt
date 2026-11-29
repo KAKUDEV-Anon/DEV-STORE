@@ -88,11 +88,11 @@ version=1.1
 ---
 Name= Backrooms Hijra
 Devloper= kaku_dev
-Download= https://cdn.jsdelivr.net/gh/KAKUDEV-web/My-apk-releses@main/Backrooms%20Hijra.apk
+Download/Update = https://cdn.jsdelivr.net/gh/KAKUDEV-web/My-apk-releses@main/Backrooms%20Hijra.apk
 Icon-img= https://i.ibb.co/DfkcJ2PS/img-u7531657590285383592-1-change-the-text-font-and-color-to-match-the-bg-and.jpg
 Screenshots= https://i.ibb.co/DfkcJ2PS/img-u7531657590285383592-1-change-the-text-font-and-color-to-match-the-bg-and.jpg
 Catagory= Game, Horror
-version=1.1
+version=2.1
 Description= ~~~// BACKROOMS HIJRA
 A true 3D WebGL survival horror built entirely in vanilla HTML, CSS, and JavaScript.
 
@@ -113,5 +113,9 @@ Features:
 • Zero external dependencies — runs offline on GitHub Pages or any static host
 
 Presented by kaku_dev //~~~
+Whats-new= ~~// Added a new level → Dream code
+New enemy → larry
+fixed bugs and many more.......💀💀💀💀💀
+this version is fire bro 💀🔥🔥💀👍👍 ~~//
 
 ---
