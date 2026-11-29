@@ -88,7 +88,8 @@ version=1.1
 ---
 Name= Backrooms Hijra
 Devloper= kaku_dev
-Download/Update = https://cdn.jsdelivr.net/gh/KAKUDEV-web/My-apk-releses@main/Backrooms%20Hijra.apk
+Download/Update = https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Backrooms%20Hijra.apk
+size= 12.5 MB
 Icon-img= https://i.ibb.co/DfkcJ2PS/img-u7531657590285383592-1-change-the-text-font-and-color-to-match-the-bg-and.jpg
 Screenshots= https://i.ibb.co/DfkcJ2PS/img-u7531657590285383592-1-change-the-text-font-and-color-to-match-the-bg-and.jpg
 Catagory= Game, Horror
