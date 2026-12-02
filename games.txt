@@ -120,3 +120,15 @@ fixed bugs and many more.......💀💀💀💀💀
 this version is fire bro 💀🔥🔥💀👍👍 ~~//
 
 ---
+-
+---
+Name= Partho Education
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Partho%20Education%20.apk
+Icon-img= https://i.ibb.co/RpGy9s7M/Screenshot-2026-11-30-at-15-12-43-Image-Editor.png
+Version= 1.0.1
+Screenshots= https://i.ibb.co/B2TbVDDT/51609.jpg, https://i.ibb.co/p6CJR02D/51610.jpg, https://i.ibb.co/ycXH5gqF/51611.jpg, https://i.ibb.co/WvgqhsMm/51612.jpg
+Catagory= Game, Educational 
+Description= ~~~// Learn html css js basics from this game! and have some fun bro 😭👍👍🔥🔥 //~~~
+
+---
