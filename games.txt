@@ -130,5 +130,5 @@ Version= 1.0.1
 Screenshots= https://i.ibb.co/B2TbVDDT/51609.jpg, https://i.ibb.co/p6CJR02D/51610.jpg, https://i.ibb.co/ycXH5gqF/51611.jpg, https://i.ibb.co/WvgqhsMm/51612.jpg
 Catagory= Game, Educational 
 Description= ~~~// Learn html css js basics from this game! and have some fun bro 😭👍👍🔥🔥 //~~~
-
+size= 14 MB
 ---
