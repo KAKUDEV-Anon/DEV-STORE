@@ -132,3 +132,15 @@ Catagory= Game, Educational
 Description= ~~~// Learn html css js basics from this game! and have some fun bro 😭👍👍🔥🔥 //~~~
 size= 14 MB
 ---
+-
+---
+Name= Summit Clash 2D 
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Summit%20Clash%202D%20.apk
+Icon-img= https://i.ibb.co/mFMnKbgB/img-u7533919346226433342-1-make-the-icon-image-for-a-game-named-summit-clash.jpg
+Version= 1.0.0
+Screenshots= https://i.ibb.co/gLghp99C/Screenshot-2026-12-03-16-19-46-64-30689a348469553d6965b6727aa641f5.jpg, https://i.ibb.co/mrN7YyG4/Screenshot-2026-12-03-16-19-50-67-30689a348469553d6965b6727aa641f5.jpg
+Catagory= Game, Funny
+Description= ~~~// Enjoy the thrill and chaos 😭👍🔥🔥🔥 (use headphones while playing)😭//~~~
+Size= 14.3 MB
+---
