@@ -144,3 +144,15 @@ Catagory= Game, Funny
 Description= ~~~// Enjoy the thrill and chaos 😭👍🔥🔥🔥 (use headphones while playing)😭//~~~
 Size= 14.3 MB
 ---
+-
+---
+Name= Mosquito Bonk
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Mosquito%20Bonk.apk
+Icon-img= https://i.ibb.co/KjsRt5Vf/icon.png
+Version= 1.0.1
+Screenshots= https://i.ibb.co/nMzjkC9f/Screenshot-2026-12-05-09-33-47-95-c5ce4c5865d39cfb6df28958e62b651f.jpg, https://i.ibb.co/v45tb1Pr/Screenshot-2026-12-05-09-33-44-75-c5ce4c5865d39cfb6df28958e62b651f.jpg
+Catagory= Game, Funny
+Description= ~~~// Bonk the mosquitos!! they are k!lling usss 😭🔥🔥😭🔥💀!//~~~
+Size= 10.1 MB
+---
