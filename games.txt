@@ -156,3 +156,42 @@ Catagory= Game, Funny
 Description= ~~~// Bonk the mosquitos!! they are k!lling usss 😭🔥🔥😭🔥💀!//~~~
 Size= 10.1 MB
 ---
+---
+Name= Backrooms
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Backrooms.apk
+Icon-img= https://i.ibb.co/PGYvRH4z/Screenshot-2026-12-07-12-12-12-38-99c04817c0de5652397fc8b56c3b3817.jpg
+Version= 1.0.0
+Screenshots= https://i.ibb.co/NnSvjbVx/Screenshot-2026-12-07-12-29-47-61-8bbb8dd073c95f0a1264c86e7555e89f.jpg, https://i.ibb.co/s9918cf8/Screenshot-2026-12-07-12-29-35-24-8bbb8dd073c95f0a1264c86e7555e89f.jpg, https://i.ibb.co/6RJ88XJj/Screenshot-2026-12-07-12-29-31-75-8bbb8dd073c95f0a1264c86e7555e89f.jpg
+Catagory= Game, Horror
+Description= ~~~// TITLE: Backrooms Escape — 4-Stage Survival
+
+TAGLINE: Four randomized chambers. One way out. Something is hunting you.
+
+SHORT DESCRIPTION:
+Navigate four procedurally generated Backrooms levels, scavenge every fuse, and reach the exit before the entity finds you.
+
+FULL DESCRIPTION:
+Escape the liminal hell of the Backrooms in a four-stage survival horror run where no two layouts are ever the same. From the mono-yellow wallpaper maze of Level 0 to the flooded concrete chambers of Sublevel 07, every room is randomly generated, every route is different, and one hostile entity stalks you the entire way.
+
+Collect all 5 fuses hidden across each stage to unlock the exit door — 6 in Crimson Surge mode. Move fast, keep your flashlight focused, and stay off the floor: the entity hunts you in every level, and sprinting is your only reliable way to outrun it. Jump onto raised platforms to break its line of pursuit, and in the Flooded Level, climb out of the water before it closes in.
+
+CHOOSE YOUR MODE:
+• Dark — Near-total blackout. Navigate by your tactical flashlight alone.
+• Normal — Fluorescent buzz and full visibility. A fair fight.
+• Crimson Surge — Red emergency strobes, relentless pursuit, 6 fuses per stage.
+
+FEATURES:
+• 4 hand-crafted level themes with randomized maze layouts every run
+• Three difficulty modes with distinct lighting, fog, and enemy behavior
+• Procedurally generated textures, lighting, and architecture
+• Cinematic stage intros, jump scares, and a full ambient soundscape
+• Keyboard & mouse or two-finger mobile touch controls
+• Local best-run time tracking — beat your own record
+
+CONTROLS:
+WASD / touch stick to move · drag to look · Space to jump · Shift to sprint · F for flashlight · Esc to pause
+
+Can you survive all four stages and make it out?//~~~
+Size= 13.3 MB
+---
