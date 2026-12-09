@@ -220,5 +220,5 @@ Features
 Pay it off before the deadline, or find out what Bomblast Bay does to borrowers who don't.
 
 Built with Three.js. A tiny chess bot. An unreasonable amount of unpaid interest. //~~~
-
+Size= 8.6 MB
 ---
