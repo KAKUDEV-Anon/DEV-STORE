@@ -222,3 +222,15 @@ Pay it off before the deadline, or find out what Bomblast Bay does to borrowers 
 Built with Three.js. A tiny chess bot. An unreasonable amount of unpaid interest. //~~~
 Size= 8.6 MB
 ---
+---
+Name= KWNL 2
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/KWNL2.apk
+Icon-img= https://i.ibb.co/N2XQnh2x/icon.png
+Version= 1.0.0
+Screenshots= https://i.ibb.co/N2XQnh2x/icon.png
+Catagory= Game, OpwnWorld
+Description= ~~~// just another OpenWorld game 💀💀 this game will wild 
+KWNL 2 → kaku world no limits 2 💀💀💀//~~~
+Size = 23.2 MB
+---
