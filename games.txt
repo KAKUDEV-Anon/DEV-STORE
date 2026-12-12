@@ -229,7 +229,7 @@ Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/KWNL
 Icon-img= https://i.ibb.co/N2XQnh2x/icon.png
 Version= 1.0.0
 Screenshots= https://i.ibb.co/N2XQnh2x/icon.png
-Catagory= Game, OpwnWorld
+Catagory= Game, OpenWorld
 Description= ~~~// just another OpenWorld game 💀💀 this game will wild 
 KWNL 2 → kaku world no limits 2 💀💀💀//~~~
 Size = 23.2 MB
