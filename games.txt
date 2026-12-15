@@ -245,3 +245,14 @@ Catagory= Game, OpenWorld
 Description= ~~~// first game with real 3d models 😭🗿🗿 enjoy//~~~
 Size= 23.3 MB
 ---
+---
+Name= Bush Rush
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Bush%20Rush.apk
+Icon-img= https://i.ibb.co/CZ8y6Mr/icon.png
+Version= 1.0.0
+Screenshots= https://i.ibb.co/CZ8y6Mr/icon.png
+Catagory= Game, Funny
+Description= ~~~// One of my funny games 🤣🤣//~~~
+Size = 10 MB
+---
