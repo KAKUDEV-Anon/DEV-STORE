@@ -256,3 +256,14 @@ Catagory= Game, Funny
 Description= ~~~// One of my funny games 🤣🤣//~~~
 Size = 10 MB
 ---
+---
+Name= Trains 1
+Devloper= kaku_dev
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Trains%201.apk
+Icon-img= https://i.ibb.co/8ghB4bG0/icon.jpg
+Version= 1.0.0
+Screenshots= https://i.ibb.co/8ghB4bG0/icon.jpg
+Catagory= Game, Horror
+Description= ~~~// first chapter of trains horror game 💀//~~~
+Size = 13 MB
+---
