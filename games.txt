@@ -274,7 +274,7 @@ Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/KWNL
 Icon-img= https://i.ibb.co/1YQZvF73/icon.png
 Version= 1.0.0
 Screenshots= https://i.ibb.co/1YQZvF73/icon.png
-Catagory= Game, 
+Catagory= Game, OpenWorld
 Description= ~~~// Kaku World no limits 2 second life 🫡👍 try it out 🫡👍 //~~~
 Size = 15 MB
 ---
