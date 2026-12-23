@@ -1,10 +1,14 @@
 ---
-Name= 
-Devloper= 
-Download= 
+Name= Kozex
+Devloper= Klus Official
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/Kozex-1.2-release.apk
 Icon-img= 
-Screenshots= 
-Catagory= App, 
-Description= ~~~// //~~~
-
+Screenshots= https://i.ibb.co/ccmZn7LZ/Meta-AI-939740216-1475989870819826-941973575413769056-n-20261223-162632.webp
+Catagory= App, Brouser
+Description= ~~~// my first brouser try it out!
+1. ad blocking 
+2. free offline ai 
+3. musics on the go//~~~
+size= 1.4 MB
+Version= 1.2
 ---
