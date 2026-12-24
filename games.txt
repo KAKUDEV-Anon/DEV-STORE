@@ -278,3 +278,14 @@ Catagory= Game, OpenWorld
 Description= ~~~// Kaku World no limits 2 second life 🫡👍 try it out 🫡👍 //~~~
 Size = 15 MB
 ---
+---
+Name= UNO 2
+Devloper= Bony Studios 
+Download= https://github.com/KAKUDEV-web/My-apk-releses/raw/refs/heads/main/UNO%202.apk
+Icon-img= https://i.ibb.co/8DB55Td0/uno2-icon-1024-1.png
+Version= 1.0.0
+Screenshots= https://i.ibb.co/8DB55Td0/uno2-icon-1024-1.png
+Catagory= Game, Funny 
+Description= ~~~// chaotic UNO 2 H4V3 F0N//~~~
+Size = 8 MB
+---
